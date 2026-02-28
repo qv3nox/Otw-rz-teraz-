@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Noworoczne prezenty</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #fff);
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+    h1 { color: #d63384; }
+    .buttons { display: flex; flex-direction: column; gap: 8px; }
+    .gift-button {
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      background: #ff69b4;
+      color: white;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .gift-button:hover { background: #e055a1; }
+    .gift-text {
+      font-size: 15px;
+      line-height: 1.6;
+      background: #fff0f6;
+      border-radius: 12px;
+      padding: 14px;
+      margin-top: 20px;
+      white-space: pre-line;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <h1>✨ Witajcie! Przygotowałam dla Was wyjątkową ofertę! 🎁 Wybierzcie swój unikalny prezent, zróbcie zrzut ekranu i wykorzystajcie go! Kliknijcie przycisk i otwórzcie swoją niespodziankę już teraz! 🎉✨</h1>
+
+  <div class="buttons">
+    <button class="gift-button" onclick="openGift(1)">Prezent 1</button>
+    <button class="gift-button" onclick="openGift(2)">Prezent 2</button>
+    <button class="gift-button" onclick="openGift(3)">Prezent 3</button>
+    <button class="gift-button" onclick="openGift(4)">Prezent 4</button>
+    <button class="gift-button" onclick="openGift(5)">Prezent 5</button>
+  </div>
+
+  <div id="gift-text" class="gift-text"></div>
+</div>
+
+<script>
+const gifts = {
+  1: "⏳ Jeśli zainwestujesz ze mną w ciągu najbliższych dwóch godzin, do Twojego końcowego zysku zostanie dodane +300$. To natychmiastowy wzrost, który wzmacnia Twój rezultat bez żadnych dodatkowych działań.",
+  2: "📈 Jeśli będziesz inwestować co najmniej trzy razy w tygodniu, to co każde kolejne trzy tygodnie doliczam Ci +60% do końcowego zysku po każdej inwestycji.",
+  3: "🌟 Jeśli nigdy wcześniej nie inwestowałeś ze mną, dziś obowiązuje maksymalny bonus dla początkujących. Po pierwszej inwestycji otrzymujesz podwójny zysk: Twój zarobek + mój prezent w wysokości Twojego zysku.\nWynik końcowy — zysk ×2.",
+  4: "🎁 Wpłacasz swój depozyt — system automatycznie zwiększa go o 50%. Jedyna zasada: kwota wpłaty nie może być niższa niż minimalny próg wejścia.",
+  5: "⚡️ System uruchamia tryb przyspieszonego startu — Twój pierwszy zysk pojawia się szybciej niż zwykle. Czas oczekiwania się skraca, a rezultat widzisz znacznie wcześniej niż standardowo."
+};
+
+function openGift(num) {
+  document.getElementById("gift-text").innerText = gifts[num];
+}
+</script>
+
+</body>
+</html>
